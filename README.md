@@ -1,4 +1,4 @@
-## Hello! :sparkles: :jack_o_lantern: :sparkles:
+## Hello! :sparkles: ⛄️ :sparkles:
 My name is Joaquin (he/him), a Software Development student and Gameplay Programmer.
 
 My main tech stack is C++, C#, and Godot (with a sprinkle of bash and python scripting for workflow automation).
